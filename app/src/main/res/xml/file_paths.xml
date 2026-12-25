@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <files-path name="pdf_files" path="documents/" />
+    <files-path name="exported" path="exported/" />
+    <cache-path name="temp_cache" path="/" />
+</paths>
